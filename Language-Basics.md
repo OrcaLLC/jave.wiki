@@ -29,6 +29,8 @@ or
 
 `pronted<"henlo world">;;` to add a newline at the end.
 
+_Note: Pronting may be moved to the "Tonr" standard library in the future._
+
 ### Variable assignment
 
 It is easy to assign a variable utilizing the `allow 2b=2` operator

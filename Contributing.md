@@ -3,6 +3,7 @@
 
 # Contributing
 - Open PRs
+- Not even once.
 
 # Drink
 - Cheer to Orca
